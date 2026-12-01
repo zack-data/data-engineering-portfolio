@@ -27,7 +27,7 @@
 
 ### Senior Data Engineer — [Fyxer](https://fyxer.com)
 
-`Aug 2025 – Present` &nbsp;·&nbsp; _1 year 3 months_
+`Aug 2025 – Present` &nbsp;·&nbsp; _1 year 4 months_
 
 _AI-powered productivity SaaS &nbsp;·&nbsp; B2C · B2B · Artificial Intelligence_
 
